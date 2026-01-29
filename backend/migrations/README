@@ -1,0 +1,6 @@
+Alembic migrations live here. For local development, the backend also auto-creates tables on startup.
+
+To use Alembic:
+- export DATABASE_URL=postgresql://...
+- alembic revision --autogenerate -m "init"
+- alembic upgrade head
